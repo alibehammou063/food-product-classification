@@ -1,0 +1,56 @@
+[
+  {
+    "product": "Plain Greek yogurt",
+    "predicted_category": "Dairy",
+    "top3": [
+      {
+        "category": "Dairy",
+        "estimated_probability": 0.9990583904945987
+      },
+      {
+        "category": "Beverages",
+        "estimated_probability": 0.0003435686347369765
+      },
+      {
+        "category": "Other foods",
+        "estimated_probability": 0.00019180335593362464
+      }
+    ]
+  },
+  {
+    "product": "Jus de pomme",
+    "predicted_category": "Beverages",
+    "top3": [
+      {
+        "category": "Beverages",
+        "estimated_probability": 0.9830453768972988
+      },
+      {
+        "category": "Other foods",
+        "estimated_probability": 0.00923938689914889
+      },
+      {
+        "category": "Fruits & vegetables",
+        "estimated_probability": 0.0034789643641729997
+      }
+    ]
+  },
+  {
+    "product": "Pasta di semola di grano duro",
+    "predicted_category": "Cereals & bakery",
+    "top3": [
+      {
+        "category": "Cereals & bakery",
+        "estimated_probability": 0.9066072383340772
+      },
+      {
+        "category": "Other foods",
+        "estimated_probability": 0.0664524024952865
+      },
+      {
+        "category": "Snacks & sweets",
+        "estimated_probability": 0.02282740662778691
+      }
+    ]
+  }
+]

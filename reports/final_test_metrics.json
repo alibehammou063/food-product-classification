@@ -1,0 +1,12 @@
+{
+    "selected_model": "LR - Word + Character + Nutrition + Country",
+    "protocol": "group-disjoint holdout; three-fold group CV",
+    "shared_nonempty_text_groups": 0,
+    "accuracy": 0.7635484984466689,
+    "macro_f1": 0.7665765551773099,
+    "weighted_f1": 0.7630249850367701,
+    "test_products": 5794,
+    "training_products": 23171,
+    "macro_f1_without_country": 0.7698383503837679,
+    "accuracy_without_country": 0.7661373835001726
+}

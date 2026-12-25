@@ -1,0 +1,7 @@
+{
+    "accuracy": 0.7749007422751597,
+    "macro_f1": 0.782307047433142,
+    "weighted_f1": 0.7733427325334824,
+    "test_products": 5793,
+    "training_products": 23172
+}

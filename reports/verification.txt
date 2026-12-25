@@ -1,0 +1,8 @@
+test_multilingual (__main__.Checks.test_multilingual) ... ok
+test_split (__main__.Checks.test_split) ... ok
+test_validation (__main__.Checks.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 7.197s
+
+OK

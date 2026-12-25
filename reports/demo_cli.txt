@@ -1,0 +1,26 @@
+Loading trained food classification model...
+Model loaded successfully.
+
+Enter the product information
+--------------------------------
+Product name: Ingredients: 
+Enter nutritional values per 100g.
+Leave a field empty if the information is unavailable.
+
+energy_kcal_100g (press Enter if unknown): fat_100g (press Enter if unknown): saturated-fat_100g (press Enter if unknown): carbohydrates_100g (press Enter if unknown): sugars_100g (press Enter if unknown): fiber_100g (press Enter if unknown): proteins_100g (press Enter if unknown): salt_100g (press Enter if unknown): sodium_100g (press Enter if unknown): 
+=============================================
+FOOD CLASSIFICATION RESULT
+=============================================
+Predicted category: Dairy
+
+Top 3 predictions:
+Dairy: 99.93%
+Beverages: 0.03%
+Other foods: 0.01%
+
+Note: probabilities are model estimates,
+not guaranteed measures of prediction reliability.
+=============================================
+
+Classify another product? (y/n): 
+Testing completed.

@@ -1,0 +1,11 @@
+check,flagged
+fat_100g: outside physical bounds,22
+saturated-fat_100g: outside physical bounds,3
+carbohydrates_100g: outside physical bounds,53
+sugars_100g: outside physical bounds,23
+fiber_100g: outside physical bounds,4
+proteins_100g: outside physical bounds,8
+salt_100g: outside physical bounds,22
+sodium_100g: outside physical bounds,13
+saturated-fat_100g > fat_100g + 0.1,30
+sugars_100g > carbohydrates_100g + 0.1,43

@@ -1,0 +1,28 @@
+{
+    "source": "Open Food Facts",
+    "dataset_type": "CSV",
+    "extraction_date": "2026-11-23T22:23:36.279150+00:00",
+    "random_seed": 42,
+    "requested_sample_size": 30000,
+    "actual_sample_size": 30000,
+    "eligible_records_seen": 1975638,
+    "columns": [
+        "code",
+        "product_name",
+        "ingredients_text",
+        "categories",
+        "categories_tags",
+        "countries_tags",
+        "energy-kcal_100g",
+        "energy-kj_100g",
+        "fat_100g",
+        "saturated-fat_100g",
+        "carbohydrates_100g",
+        "sugars_100g",
+        "fiber_100g",
+        "proteins_100g",
+        "salt_100g",
+        "sodium_100g"
+    ],
+    "sampling_method": "Reservoir sampling"
+}
